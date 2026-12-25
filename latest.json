@@ -1,7 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "1.37.0",
-  "downloadUrl": "https://github.com/Wenghlh/boba-log/releases/download/v1.37.0/app-release.apk",
-  "notes": "全自动发布链路：GitHub Releases 直链 + 自动更新 manifest",
-  "publishedAt": "2026-12-26T00:46:40+08:00"
+  "versionCode": 39,
+  "versionName": "1.38.0",
+  "downloadUrl": "https://api.github.com/repos/wenghlh/boba-log/releases/assets/941732406",
+  "notes": "更新源改走 GitHub API（国内更稳）：manifest 双地址回退、API 资产下载",
+  "publishedAt": "2026-12-26T01:02:24+08:00",
+  "appUrl": "https://github.com/Wenghlh/boba-log/releases/download/v1.38.0/app-release.apk"
 }
